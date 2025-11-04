@@ -1,0 +1,9 @@
+<%- include('../partials/header') %>
+<h2>Categories</h2>
+<a href="/categories/add">Add New Category</a>
+<ul>
+  <% categories.forEach(c => { %>
+    <li><%= c.name %></li>
+  <% }) %>
+</ul>
+<%- include('../partials/footer') %>
